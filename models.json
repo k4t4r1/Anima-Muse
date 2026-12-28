@@ -1,0 +1,75 @@
+{
+  "revision": "1bb9a04f43992ebb2ad28bcdb79bf14fc6ddf101",
+  "files": [
+    {
+      "path": "split_files/diffusion_models/anima-turbo-v1.2b.safetensors",
+      "size": 4182230656,
+      "sha256": "15e47432107d9786008f9f0e0825b84db65f5b1a83f9cb6bdae08bd612abc25e",
+      "layout_sha256": "7ea9527f55a57755203f12c23a9b3350dc0b8003d5dbc0ecde2ac388d717b277",
+      "data_bytes": 4182137856
+    },
+    {
+      "path": "split_files/text_encoders/qwen_3_06b_base.safetensors",
+      "size": 1192135096,
+      "sha256": "cd2a512003e2f9f3cd3c32a9c3573f820bb28c940f73c57b1ddaa983d9223eba",
+      "layout_sha256": "e81aa5427c8da26991ead2a5ce114c87145a9304d3de8c4b6e015584c2bcc080",
+      "data_bytes": 1192099840
+    },
+    {
+      "path": "split_files/vae/qwen_image_vae.safetensors",
+      "size": 253806246,
+      "sha256": "a70580f0213e67967ee9c95f05bb400e8fb08307e017a924bf3441223e023d1f",
+      "layout_sha256": "8f428167978dbf095cc055662d7fdf7598ce8b1e06c51901f0ff42811135a8d6",
+      "data_bytes": 253785062
+    }
+  ],
+  "comfy_revision": "42fcf290e59d10fc02f0ffeda9a2be8232402b88",
+  "tokenizer": [
+    {
+      "path": "comfy/text_encoders/qwen25_tokenizer/tokenizer_config.json",
+      "size": 8018,
+      "sha256": "49292bd4a58a43382bf01311bc3ed7a151a7f16fe07d155e900ea1af281555db"
+    },
+    {
+      "path": "comfy/text_encoders/qwen25_tokenizer/vocab.json",
+      "size": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "comfy/text_encoders/qwen25_tokenizer/merges.txt",
+      "size": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "path": "comfy/text_encoders/t5_tokenizer/tokenizer.json",
+      "size": 2424256,
+      "sha256": "6cd1badb7467cdab971403bbeb1945070ca385652385a2b6549f672b08089dfc"
+    }
+  ],
+  "additional_models": [
+    {
+      "path": "split_files/diffusion_models/anima-turbo-v1.1.safetensors",
+      "size": 4182230656,
+      "sha256": "fba11953276b57edf59d1dc4f1857ac05aa079c56f982b4d7c20298d57d3f7eb"
+    },
+    {
+      "path": "split_files/diffusion_models/anima-turbo-v1.2.safetensors",
+      "size": 4182230656,
+      "sha256": "61399914175858db09b03f329a93193277a8e682077695b5ee006c12fb22be21"
+    }
+  ],
+  "local_models": [],
+  "lora_revision": "218b5466a07e8a79328dd8b73ff810706d73cb86",
+  "loras": [
+    {
+      "path": "anima-highres-aesthetic-boost.safetensors",
+      "size": 138662176,
+      "sha256": "db5b2dcc4e1afa215058b7a85fb9377124c2e9aabd48c25e595af7199207c299"
+    },
+    {
+      "path": "anima-rl-v0.1.safetensors",
+      "size": 148902616,
+      "sha256": "a5594421702cb50696b8ac9422273110eaaaa050aa7d98cc4fbbf5918aa5064f"
+    }
+  ]
+}

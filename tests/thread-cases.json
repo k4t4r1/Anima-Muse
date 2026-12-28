@@ -1,0 +1,128 @@
+{
+  "R": {
+    "config": {
+      "prompt": "a white fox in the snow",
+      "negative_prompt": "",
+      "size": "96x128",
+      "steps": 3,
+      "cfg": 1,
+      "shift": 3,
+      "seed": 2026,
+      "sampler": "euler",
+      "scheduler": "simple",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "7b877a5c3d68ddcd08eeda50354967bd728a2919a2131e85bcfe03094aa01d81",
+      "avx512": "37b038eee6521aebe70053e9fa6f627b97f1027eaf05e80d424dff2f5eca20fa"
+    }
+  },
+  "A": {
+    "config": {
+      "prompt": "a blue sailboat on a misty lake, watercolor",
+      "negative_prompt": "",
+      "size": "128x96",
+      "steps": 3,
+      "cfg": 1,
+      "shift": 1.25,
+      "seed": 710395,
+      "sampler": "euler_ancestral",
+      "scheduler": "exponential",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "c787662f58601852e3ac395ffd32cac647c5aa608db00084ef6afd219d8b3656",
+      "avx512": "3fb6d654102ae435a1308635448a10f4c7fb5c1954bf022143bc764bb8b8d1c2"
+    }
+  },
+  "B": {
+    "config": {
+      "prompt": "an old brass lantern, soft candle light",
+      "negative_prompt": "",
+      "size": "80x112",
+      "steps": 5,
+      "cfg": 1,
+      "shift": 2.25,
+      "seed": 9817264,
+      "sampler": "dpmpp_2m_sde",
+      "scheduler": "sgm_uniform",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "c9ceb3dd6d11537cc32e75a0d2cbba694b9413dc10d13c9130d1746834e18138",
+      "avx512": "f00313afbc6bd980fa3b2369b4b9ddd7c858c7cbafde12f9ef17ef437e725bd9"
+    }
+  },
+  "C": {
+    "config": {
+      "prompt": "green hills, a small windmill, clear sky",
+      "negative_prompt": "fog, blurry",
+      "size": "112x80",
+      "steps": 2,
+      "cfg": 1.5,
+      "shift": 3.5,
+      "seed": 8675309,
+      "sampler": "heun",
+      "scheduler": "beta",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "cb546c5d1c604c45760a7d0b6c602af7663e3324e890b8662e61642a833968dc",
+      "avx512": "0412b77cb9a2050b1afb23190c4c1e7e9ef9f5f06b8e0f5997e09cf51dfe8726"
+    }
+  },
+  "D": {
+    "config": {
+      "prompt": "a paper crane on a wooden desk, detailed ink illustration",
+      "negative_prompt": "",
+      "size": "128x128",
+      "steps": 3,
+      "cfg": 1,
+      "shift": 4.25,
+      "seed": 4294967457,
+      "sampler": "dpmpp_2m",
+      "scheduler": "normal",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "0e1f25811fe9e41db89882d564ecdf3646191aca292c2578734b274de7b99740",
+      "avx512": "4413417dfef8a31f7167cd41bd37097c6d5b4f923e40e517263ad1b24653665b"
+    }
+  },
+  "E": {
+    "config": {
+      "prompt": "black cat, yellow eyes, starry night, stained glass",
+      "negative_prompt": "",
+      "size": "144x96",
+      "steps": 2,
+      "cfg": 1,
+      "shift": 1.8,
+      "seed": 3194919,
+      "sampler": "euler",
+      "scheduler": "karras",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "d5a25bebc8a0ba1e0884a9d86c3ceff239aab0325dea767f61797d4401d4a1ae",
+      "avx512": "f5aba4772a57c1efa22e96e35814131e06ec3bd8b1fd1c6b8bc60dbd523f0931"
+    }
+  },
+  "F": {
+    "config": {
+      "prompt": "a small red tram crossing a stone bridge on a rainy evening, with golden reflections in the river",
+      "negative_prompt": "",
+      "size": "112x96",
+      "steps": 2,
+      "cfg": 1.0,
+      "shift": 2.75,
+      "seed": 10939201,
+      "sampler": "euler_ancestral",
+      "scheduler": "karras",
+      "mode": "exact"
+    },
+    "rgb_sha256_2t": {
+      "avx2": "8c9e0a81bd4005edd4eb962bf1a2dd7e2cec7cb60b6d3b339cc76c540329455a",
+      "avx512": "ff6796e190782769c4a1d9cff56b875d641c0c687d0470e5780091590f85fc95"
+    }
+  }
+}

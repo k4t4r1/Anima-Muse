@@ -1,0 +1,14 @@
+{
+  "prompt": "masterpiece, best quality, no humans, animal focus, a white fox sitting in a snowy forest, red berries, sunlight, anime illustration",
+  "negative_prompt": "",
+  "sampler": "euler",
+  "scheduler": "simple",
+  "steps": 8,
+  "cfg": 1.0,
+  "shift": 3.0,
+  "seed": 42,
+  "size": "256x256",
+  "mode": "exact",
+  "backend": "auto",
+  "output": "output/fox-json.png"
+}

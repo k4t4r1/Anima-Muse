@@ -1,0 +1,20 @@
+{
+  "negative_prompt": "",
+  "sampler": "euler",
+  "scheduler": "simple",
+  "steps": 8,
+  "cfg": 1.0,
+  "shift": 3.0,
+  "seed": "random",
+  "size": "512x896",
+  "mode": "exact",
+  "backend": "auto",
+  "threads": null,
+  "cpus": null,
+  "metadata": true,
+  "model": "anima-turbo-v1.2b.safetensors",
+  "text_encoder": "qwen_3_06b_base.safetensors",
+  "vae": "qwen_image_vae.safetensors",
+  "shared_cfg": true,
+  "loras": []
+}

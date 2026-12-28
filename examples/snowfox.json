@@ -1,0 +1,18 @@
+{
+  "prompt": "masterpiece, best quality, anime illustration, 1girl, solo, adult woman, cowboy shot, framed from head to mid-thigh, standing, looking at viewer, fox ears with white inner fur and dark tips, very long light blonde hair, swept bangs, bright blue eyes, gentle smile, rosy cheeks from the cold, thick red plaid scarf, dark navy winter duffle coat with wooden toggles, black trousers, brown leather gloves, holding a steaming white mug with both hands at waist level, fluffy fox tail, snow-covered pine trees, clear blue sky, winter sunlight, soft rim light",
+  "negative_prompt": "",
+  "sampler": "euler",
+  "scheduler": "simple",
+  "steps": 8,
+  "cfg": 1.0,
+  "shift": 2.5,
+  "seed": 1247266312,
+  "size": "512x896",
+  "mode": "exact",
+  "backend": "auto",
+  "threads": "auto",
+  "model": "anima-turbo-v1.2b.safetensors",
+  "text_encoder": "qwen_3_06b_base.safetensors",
+  "vae": "qwen_image_vae.safetensors",
+  "loras": []
+}

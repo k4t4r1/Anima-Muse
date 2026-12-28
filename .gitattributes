@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+licenses/** linguist-vendored
+native/avx_mathfun.h linguist-vendored
+native/gelu.h linguist-generated
+tests/comfy_cpu.py linguist-detectable=false
+licenses/** -whitespace
+native/avx_mathfun.h -whitespace

@@ -1,0 +1,22 @@
+{
+  "prompt": "masterpiece, best quality, safe, no humans, animal focus, a fluffy orange tabby cat wearing a red scarf, sitting on a stone wall, seaside town, blue ocean, white houses, summer, blue sky, clouds, flowers, sunlight, anime illustration",
+  "negative_prompt": "",
+  "sampler": "euler",
+  "scheduler": "simple",
+  "steps": 8,
+  "cfg": 1.0,
+  "shift": 3.0,
+  "seed": 314159,
+  "size": "512x896",
+  "mode": "exact",
+  "backend": "auto",
+  "threads": null,
+  "cpus": null,
+  "output": null,
+  "model": "anima-turbo-v1.2b.safetensors",
+  "text_encoder": "qwen_3_06b_base.safetensors",
+  "vae": "qwen_image_vae.safetensors",
+  "metadata": true,
+  "shared_cfg": true,
+  "loras": []
+}

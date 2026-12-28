@@ -1,0 +1,102 @@
+{
+  "preset": "muse.json",
+  "parts": [
+    "examples/parts/base.json"
+  ],
+  "jobs": [
+    {
+      "output": "output/selfie_20261228_morning.png",
+      "parts": [
+        "examples/parts/indoor.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "reading a book by the window",
+      "replace_base": [
+        "expressionless=gentle slight smile"
+      ]
+    },
+    {
+      "output": "output/selfie_20261228_noon.png",
+      "parts": [
+        "examples/parts/standard.json",
+        "examples/parts/park.json"
+      ],
+      "prompt": "having lunch on a bench"
+    },
+    {
+      "output": "output/selfie_20261228_afternoon.png",
+      "parts": [
+        "examples/parts/standard.json",
+        "examples/parts/park.json"
+      ],
+      "prompt": "walking, side view"
+    },
+    {
+      "output": "output/selfie_20261228_evening.png",
+      "parts": [
+        "examples/parts/indoor.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "waving, upper body"
+    },
+    {
+      "output": "output/selfie_20261228_night.png",
+      "parts": [
+        "examples/parts/home.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "drinking tea, close-up"
+    },
+    {
+      "output": "output/selfie_20261228_stock1.png",
+      "parts": [
+        "examples/parts/home.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "looking at the viewer"
+    },
+    {
+      "output": "output/selfie_20261228_stock2.png",
+      "parts": [
+        "examples/parts/indoor.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "watering a plant"
+    },
+    {
+      "output": "output/selfie_20261228_stock3.png",
+      "parts": [
+        "examples/parts/standard.json",
+        "examples/parts/park.json"
+      ],
+      "prompt": "holding a sketchbook"
+    },
+    {
+      "output": "output/selfie_20261228_stock4.png",
+      "parts": [
+        "examples/parts/standard.json",
+        "examples/parts/park.json"
+      ],
+      "prompt": "taking a photo"
+    },
+    {
+      "output": "output/selfie_20261228_stock5.png",
+      "parts": [
+        "examples/parts/indoor.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "playing piano"
+    },
+    {
+      "output": "output/selfie_20261228_trial.png",
+      "parts": [
+        "examples/parts/home.json",
+        "examples/parts/room.json"
+      ],
+      "prompt": "stretching both arms, low angle",
+      "sampler": "heun",
+      "scheduler": "normal",
+      "steps": 4
+    }
+  ]
+}

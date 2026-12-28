@@ -1,0 +1,18 @@
+{
+  "prompt_parts": {
+    "base": "adult woman, short black hair, expressionless, watercolor",
+    "outfit": "red scarf, wool coat",
+    "background": "snowy forest"
+  },
+  "sampler": "euler",
+  "scheduler": "sgm_uniform",
+  "steps": 4,
+  "cfg": 1,
+  "shift": 3,
+  "seed": "random",
+  "size": "512x896",
+  "mode": "exact",
+  "backend": "auto",
+  "threads": 2,
+  "model": "anima-turbo-v1.2b.safetensors"
+}
